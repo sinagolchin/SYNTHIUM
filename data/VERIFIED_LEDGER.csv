@@ -1,7 +1,7 @@
 case,status,note
 Gleason v. Durden,CONFIRMED,full text; original coding matched
 Kellogg v. Middlesex Mutual,PARTIAL,posture+notch confirmed; reasoning not yet retrieved
-Gottesman v. Kratter,CONFIRMED,full text; original coding matched
+Gottesman v. Kratter,PARTIAL,procedural history and disposition confirmed (Affirmed); full opinion not yet read; original coding matched
 BGH 3 StR 371/24 (Germany),CONFIRMED,"complete text; new case, criminal"
 AB v Newport City Council (UK),CONFIRMED,"complete text; new case, admin"
 "State v. Alcenat (CT, criminal)",CONFIRMED,full opinion PDF read in entirety; seam explicit in standard-of-review; CLEAN_AFFIRM

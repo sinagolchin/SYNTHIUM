@@ -30,7 +30,7 @@ which number means what. When a doc disagrees with it, this table wins.
 
 | Number | What it is | Status |
 |---|---|---|
-| **38** | Cases in `data/VERIFIED_LEDGER.csv` (37 confirmed against full text, 1 partial) | **Current. The only authoritative case count.** |
+| **38** | Cases in `data/VERIFIED_LEDGER.csv` (36 confirmed against full text, 2 partial) | **Current. The only authoritative case count.** |
 | **15/20 vs 9/20** | Campaign A, notch model vs always-affirm, predictions hash-logged before reveal | Current. Strongest test so far; p ≈ 0.15 paired |
 | **2/3 vs 2/3** | Open phase after Campaign A, same protocol | Current, in progress |
 | **90 points, 6 jurisdictions** | `data/T1_POINTS.csv` for the T1 review-barrier candidate | Current. No fit until ≥30 points in ≥5 jurisdictions |
