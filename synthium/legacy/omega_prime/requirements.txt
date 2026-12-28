@@ -1,0 +1,7 @@
+# For app.py only; the rest of this folder uses the standard library.
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.5
+sentence-transformers>=3.0
+# To run the API tests:
+httpx>=0.25
