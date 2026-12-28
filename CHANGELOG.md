@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-28: Omega Prime added to the earlier versions
+
+Omega Prime (Dec 22 2025) was written on a branch that was never merged, so the Nov 24
+restoration missed it. It is now `synthium/legacy/omega_prime/`, under consideration like the
+rest, and every number it gives is UNTESTED.
+
+- Corrected while restoring: a false claim of being "empirically grounded" (the ratings were
+  invented), a "correlation" that could not fall below 0.5, API endpoints that rejected
+  the README's own examples, results sent to every connected client, and requirements that no
+  longer installed. The folder's `README.md` lists every change.
+- No catalogue vector, label, weight or phase cutoff was changed. The phase rule disagrees with 5 of the 20
+  labels; that is reported, not tuned away.
+- `docs/UNDER_CONSIDERATION.md`: six new entries (`OP-...`), 132 in all.
+- `tests/test_legacy_omega_prime.py`. New extra: `legacy-omega-prime`.
+- No change to the ruler, the ledgers, or any existing result.
+
 ## 2026-11-24: every earlier version brought back, nothing retired
 
 Sina's call: "Don't retire things because we did something wrong ... collectively all the

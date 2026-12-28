@@ -22,7 +22,8 @@ Every entry's status is **under consideration**. Every number any of them gives 
 
 - Restored code: `synthium/legacy/` (one folder per version; see its `__init__.py` for what
   each needs). Imports were changed only so the folders work inside one package; each such
-  line is marked `RESTORED 2026-11-24`.
+  line is marked `RESTORED 2026-11-24`. `omega_prime`, added 28 Dec 2026, was also corrected;
+  its `README.md` lists the changes.
 - Untouched originals: `archive/` (the V2.2 to V3.4 PDFs and their text, the V4 code, the
   set-aside docs of V4.3.1 to V8 in `archive/originals_docs/`).
 - The phenomenon framework: `synthium/phenomena/`. Each old phenomenon (grief, joy, office
@@ -43,6 +44,8 @@ Every entry's status is **under consideration**. Every number any of them gives 
 Sina, 24 Nov 2026: "I remember claude even proposed formulas". These are the ones a source
 names as Claude's. Search the list for "Claude" in the proposed-by column.
 
+- **Omega Prime, Dec 22 2025** (added to this list on 28 Dec 2026): `OP-PROFILES`,
+  `OP-WELLBEING`, `OP-STABILITY` and `OP-PHASES`.
 - **Jan 2 2026, a dialogue on fear** (a claude.ai chat, text only): `FEAR-LOSS`
   (Fear of Loss = Connection x Possibility x Powerlessness), `FEAR-PARTS` (Sina's parts,
   with Connection written as Love + Obsession), `PHEN-CYCLE` (phenomena made of each other
@@ -75,7 +78,7 @@ The list below is generated from `synthium/phenomena/catalogue.py`; edit that fi
 
 <!-- BEGIN GENERATED: python -m synthium.phenomena index --write -->
 
-126 entries. Every one: status **under consideration**, evidence **UNTESTED** unless the earlier result column says what an earlier test found.
+132 entries. Every one: status **under consideration**, evidence **UNTESTED** unless the earlier result column says what an earlier test found.
 
 ### V1
 
@@ -104,6 +107,17 @@ The list below is generated from `synthium/phenomena/catalogue.py`; edit that fi
 | `V2-RANGE` | V2 (Dec 2025) | formula | attraction range | - | Attraction range = r x distance | r, x, y, z | How far a resonant phenomenon reaches. | Set aside in V6.1 (Jun 25 2026): the five numbers came from counting keywords or hand-set profiles, and the formulas were printed as measurement without a test. | - | `synthium/legacy/v2/omega_v2.py` |
 | `V2-ENTROPY-GRAD` | V2 (Dec 2025) | formula | entropy gradient | - | Entropy gradient = S / \|z\| | S, z | Disorder changes with height. | Set aside in V6.1 (Jun 25 2026): the five numbers came from counting keywords or hand-set profiles, and the formulas were printed as measurement without a test. | - | `synthium/legacy/v2/omega_v2.py` |
 | `V2-FIELD-ANALYSIS` | V2 (Dec 2025) | tool | phenomenon field | - | Quality field: gradients, hot and cold spots, coherence of many located vectors | x, y, z, v, R, r, C, S | Qualities form fields across space. | Set aside in V6.1 (Jun 25 2026): the five numbers came from counting keywords or hand-set profiles, and the formulas were printed as measurement without a test. | - | `synthium/legacy/v2/reality_field.py` |
+
+### Omega Prime
+
+| id | version | kind | phenomenon | proposed by | what it says | dimensions | what it claimed | why it was set aside | earlier result | where it lives now |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `OP-ANCHORS` | Omega Prime (Dec 2025) | tool | every phenomenon | - | Each of v, R, r, S = 1 / (1 + e^(-5 (similarity to high anchor - similarity to low anchor)));  C = 1 - S/2 | v, R, r, C, S | A text's meaning, not its keywords, places it on the five dimensions. | Never merged, and missing from the Nov 24 2026 restoration; added Dec 28 2026. The numbers were hand-set and no real ratings were ever collected. | - | `synthium/legacy/omega_prime/app.py` |
+| `OP-PROFILES` | Omega Prime (Dec 2025) | profile | 20 named states | Claude | A hand-set vector and phase label for each of 20 states, from Burnout to Sakshatakara | v, R, r, C, S | Each state has its own place on the five dimensions. | Never merged, and missing from the Nov 24 2026 restoration; added Dec 28 2026. The numbers were hand-set and no real ratings were ever collected. | - | `synthium/legacy/omega_prime/phenomena.py` |
+| `OP-WELLBEING` | Omega Prime (Dec 2025) | formula | wellbeing | Claude | Wellbeing = 0.3 r + 0.3 C + 0.2 (1 - R) + 0.2 (1 - S) | r, C, R, S | Connection and capacity raise wellbeing; resistance and disorder lower it. | Never merged, and missing from the Nov 24 2026 restoration; added Dec 28 2026. The numbers were hand-set and no real ratings were ever collected. | - | `synthium/legacy/omega_prime/engine.py` |
+| `OP-STABILITY` | Omega Prime (Dec 2025) | formula | stability | Claude | Stability = 0.4 (1 - S) + 0.4 C + 0.2 (1 - R) | S, C, R | Order and capacity make a state stable. | Never merged, and missing from the Nov 24 2026 restoration; added Dec 28 2026. The numbers were hand-set and no real ratings were ever collected. | - | `synthium/legacy/omega_prime/engine.py` |
+| `OP-PHASES` | Omega Prime (Dec 2025) | law | every phenomenon | Claude | Dissolution if v<0.2, R<0.2, r>0.8; else transcendence if S<0.3, C>0.7, r>0.7; else integration if S<0.5, C>0.5, r>0.5; else awakening | v, R, r, C, S | States fall into four phases. | Never merged, and missing from the Nov 24 2026 restoration; added Dec 28 2026. The numbers were hand-set and no real ratings were ever collected. The cutoffs disagree with 5 of its own 20 phase labels. | - | `synthium/legacy/omega_prime/engine.py` |
+| `OP-VALIDATOR` | Omega Prime (Dec 2025) | tool | validation | - | Closeness = 1 - \|catalogue value - mean rating\|, which must also beat a neutral 0.5 guess | v, R, r, C, S | Catalogue vectors can be checked against people's ratings. | Never merged, and missing from the Nov 24 2026 restoration; added Dec 28 2026. The numbers were hand-set and no real ratings were ever collected. The original measure, 1 / (1 + \|difference\|), was called a correlation but could not fall below 0.5; it was replaced when restored. | - | `synthium/legacy/omega_prime/validation.py` |
 
 ### V2.2
 

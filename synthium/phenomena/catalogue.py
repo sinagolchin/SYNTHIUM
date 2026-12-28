@@ -71,6 +71,10 @@ _OMEGA_SET_ASIDE = (
     "Set aside in V6.1 (Jun 25 2026): the five numbers came from counting keywords or "
     "hand-set profiles, and the formulas were printed as measurement without a test."
 )
+_PRIME_SET_ASIDE = (
+    "Never merged, and missing from the Nov 24 2026 restoration; added Dec 28 2026. The "
+    "numbers were hand-set and no real ratings were ever collected."
+)
 _V3_SET_ASIDE = (
     "Set aside in V6.1: the V3 PDFs presented it as a discovered law of reality rather "
     "than a proposal to be tested; no case data was ever used."
@@ -146,6 +150,37 @@ RECORDS: List[Record] = [
            "Quality field: gradients, hot and cold spots, coherence of many located vectors",
            ("x", "y", "z", "v", "R", "r", "C", "S"), "Qualities form fields across space.",
            _OMEGA_SET_ASIDE, where="synthium/legacy/v2/reality_field.py"),
+    # ------------------------------------------------------------------ Omega Prime
+    Record("OP-ANCHORS", "tool", "every phenomenon", "Omega Prime (Dec 2025)",
+           "Each of v, R, r, S = 1 / (1 + e^(-5 (similarity to high anchor - similarity to low anchor)));  C = 1 - S/2",
+           tuple(DIMENSIONS_5D), "A text's meaning, not its keywords, places it on the five dimensions.",
+           _PRIME_SET_ASIDE, where="synthium/legacy/omega_prime/app.py"),
+    Record("OP-PROFILES", "profile", "20 named states", "Omega Prime (Dec 2025)",
+           "A hand-set vector and phase label for each of 20 states, from Burnout to Sakshatakara",
+           tuple(DIMENSIONS_5D), "Each state has its own place on the five dimensions.",
+           _PRIME_SET_ASIDE, where="synthium/legacy/omega_prime/phenomena.py", proposed_by="Claude"),
+    Record("OP-WELLBEING", "formula", "wellbeing", "Omega Prime (Dec 2025)",
+           "Wellbeing = 0.3 r + 0.3 C + 0.2 (1 - R) + 0.2 (1 - S)", ("r", "C", "R", "S"),
+           "Connection and capacity raise wellbeing; resistance and disorder lower it.",
+           _PRIME_SET_ASIDE, where="synthium/legacy/omega_prime/engine.py", proposed_by="Claude",
+           compute=lambda p: p["r"] * 0.3 + p["C"] * 0.3 + (1 - p["R"]) * 0.2 + (1 - p["S"]) * 0.2),
+    Record("OP-STABILITY", "formula", "stability", "Omega Prime (Dec 2025)",
+           "Stability = 0.4 (1 - S) + 0.4 C + 0.2 (1 - R)", ("S", "C", "R"),
+           "Order and capacity make a state stable.", _PRIME_SET_ASIDE,
+           where="synthium/legacy/omega_prime/engine.py", proposed_by="Claude",
+           compute=lambda p: (1 - p["S"]) * 0.4 + p["C"] * 0.4 + (1 - p["R"]) * 0.2),
+    Record("OP-PHASES", "law", "every phenomenon", "Omega Prime (Dec 2025)",
+           "Dissolution if v<0.2, R<0.2, r>0.8; else transcendence if S<0.3, C>0.7, r>0.7; "
+           "else integration if S<0.5, C>0.5, r>0.5; else awakening",
+           tuple(DIMENSIONS_5D), "States fall into four phases.",
+           _PRIME_SET_ASIDE + " The cutoffs disagree with 5 of its own 20 phase labels.",
+           where="synthium/legacy/omega_prime/engine.py", proposed_by="Claude"),
+    Record("OP-VALIDATOR", "tool", "validation", "Omega Prime (Dec 2025)",
+           "Closeness = 1 - |catalogue value - mean rating|, which must also beat a neutral 0.5 guess",
+           tuple(DIMENSIONS_5D), "Catalogue vectors can be checked against people's ratings.",
+           _PRIME_SET_ASIDE + " The original measure, 1 / (1 + |difference|), was called a correlation "
+           "but could not fall below 0.5; it was replaced when restored.",
+           where="synthium/legacy/omega_prime/validation.py"),
     Record("V2.2-BURN", "formula", "burn rate (exhaustion)", "V2.2 (Jan 2026)",
            "Burn rate = v x R;  time to failure = C / (burn rate - sustainability limit)",
            ("v", "R", "C"), "Fast work against resistance exhausts a system; capacity sets how long it lasts.",

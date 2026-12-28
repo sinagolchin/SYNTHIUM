@@ -59,7 +59,7 @@ synthium/                  the package (standard library only)
   geometry/                V4's manifold, tensors and dimension discovery on case scores (numpy)
   phenomena/               every phenomenon as a structure with its own dimensions, and the
                            catalogue of every past formula, unit, axiom and tool (numpy)
-  legacy/                  every earlier version (V1 to V8, SynthiumBot) restored as live code;
+  legacy/                  every earlier version (V1 to V8, Omega Prime, SynthiumBot) restored as live code;
                            all under consideration, results UNTESTED
   paths.py                 where the data folder is (override with SYNTHIUM_DATA)
   cli.py                   the command line
@@ -77,7 +77,7 @@ data/
   blind_dryrun_2026-11-10/ the November tool's dry run
 archive/                   untouched originals: V2.2 to V3.4 PDFs and text, V4 code, set-aside docs
 docs/                      the living research documents (start with STATUS.md and RULER.md)
-tests/                     129 tests (numpy, scipy, torch ones skip when not installed)
+tests/                     144 tests (numpy, scipy, torch, fastapi ones skip when not installed)
 ```
 
 ## Run it

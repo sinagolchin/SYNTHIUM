@@ -23,6 +23,8 @@ geometry = ["numpy>=1.20"]
 legacy = ["numpy>=1.20", "scipy>=1.7", "scikit-learn>=1.0"]
 # V4.3.1's neural encoder (synthium.legacy.v4_3_1.neural) needs PyTorch.
 legacy-neural = ["numpy>=1.20", "scipy>=1.7", "scikit-learn>=1.0", "torch>=1.10"]
+# Omega Prime's API (synthium.legacy.omega_prime.app); its core needs nothing extra.
+legacy-omega-prime = ["fastapi>=0.110", "uvicorn[standard]>=0.29", "pydantic>=2.5", "sentence-transformers>=3.0"]
 # SynthiumBot (synthium.legacy.synthiumbot); set TELEGRAM_TOKEN in the environment.
 legacy-bot = ["numpy>=1.20", "scipy>=1.7", "scikit-learn>=1.0", "python-telegram-bot>=20"]
 
